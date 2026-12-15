@@ -345,16 +345,6 @@ input[type="submit"]:focus-visible {
   object-fit: cover;
 }
 
-.video-note {
-  margin-top: 0.8rem;
-  color: var(--muted);
-  font-size: 0.85rem;
-}
-
-code {
-  color: var(--coral-dark);
-}
-
 .kits-section {
   padding-bottom: 7rem;
 }
